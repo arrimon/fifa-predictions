@@ -1,0 +1,60 @@
+/* @import "tailwindcss";
+
+/* src/index.css */
+
+
+/* html {
+  scroll-behavior: smooth;
+} */
+/* 
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #07190e;
+  font-family: 'MyCustomFont', sans-serif;
+} */
+
+/* #root {
+  min-height: 100vh;
+} */
+
+/* img {
+  display: block;
+  max-width: 100%;
+}  */
+
+
+@import "tailwindcss";
+
+/* 1. Define the font with proper performance settings */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #07190e;
+  font-family: "Roboto Condensed", sans-serif;
+}
+
+h1,
+h2,
+h3,
+.title {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+#root {
+  min-height: 100vh;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
